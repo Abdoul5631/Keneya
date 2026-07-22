@@ -1,0 +1,14 @@
+@startuml
+
+[*] --> EnCoursReservation
+
+EnCoursReservation --> Paye : paiement effectué
+EnCoursReservation --> Annule : annulation
+
+Paye --> Termine : consultation réalisée
+Paye --> Annule : annulation
+
+Termine --> [*]
+Annule --> [*]
+
+@enduml

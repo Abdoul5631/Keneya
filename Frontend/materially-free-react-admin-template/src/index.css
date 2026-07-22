@@ -1,0 +1,50 @@
+/* simpebar styles */
+@import 'simplebar-react/dist/simplebar.min.css';
+
+/* ── Responsive global ──────────────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  overflow-x: hidden;
+  max-width: 100vw;
+}
+
+/* Empêche le débordement sur les images et médias */
+img, video, iframe {
+  max-width: 100%;
+}
+
+/* Empêche les mots trop longs de déborder */
+p, span, h1, h2, h3, h4, h5, h6, td, th, li {
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+/* apex chart styles */
+.apexcharts-legend-marker {
+  margin-right: 8px !important;
+}
+
+.apexcharts-legend-text {
+  padding-right: 4px;
+}
+
+.apexcharts-canvas .apexcharts-svg {
+  background: transparent !important;
+}
+
+/* If .apexcharts-tooltip-title is missing */
+.apexcharts-tooltip:not(:has(.apexcharts-tooltip-title)) > .apexcharts-active {
+  padding-bottom: 0;
+}
+
+/* If .apexcharts-tooltip-title is present but empty */
+.apexcharts-tooltip:has(.apexcharts-tooltip-title:empty) > .apexcharts-active {
+  padding-bottom: 0;
+}
+
+.apexcharts-tooltip-text-y-label:empty + .apexcharts-tooltip-text-y-value {
+  margin-left: 0;
+}
